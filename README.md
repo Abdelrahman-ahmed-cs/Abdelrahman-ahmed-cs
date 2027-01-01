@@ -26,14 +26,14 @@ running-hessaty/   maintaining-spark/   open-to-internships/
 <table>
 <tr>
 <td width="50%" valign="top">
-<a href="https://manasa-eg.com"><img src="assets/card-hessaty.webp" width="100%" alt="Hessaty: everything around the class"></a>
+<a href="https://manasa-eg.com"><img src="assets/card-hessaty.webp" width="100%" alt="Hessaty"></a>
 <h3>Hessaty</h3>
 <p>A school platform I founded, built solo and run. Every teacher gets a branded academy on their own subdomain: protected video, auto-graded exams, payments, WhatsApp reports to parents, and an offline QR scanner for attendance. A Gemini agent marks essays, even photographed handwriting.</p>
 <p><code>Vue</code> <code>Node.js</code> <code>Appwrite</code> <code>Kubernetes</code></p>
 <p><a href="https://manasa-eg.com">visit</a></p>
 </td>
 <td width="50%" valign="top">
-<a href="https://sparkinphysics.com"><img src="assets/card-spark.webp" width="100%" alt="Spark in Physics homepage"></a>
+<a href="https://sparkinphysics.com"><img src="assets/card-spark.webp" width="100%" alt="Spark in Physics"></a>
 <h3>Spark in Physics</h3>
 <p>A complete learning platform that takes one teacher's physics courses online. Built, sold, and live with 1,000+ students. I keep it running under a support contract, with Firestore security rules backed by 44 automated tests.</p>
 <p><code>React</code> <code>TypeScript</code> <code>Firebase</code> <code>Cloudflare Workers</code></p>
@@ -42,14 +42,14 @@ running-hessaty/   maintaining-spark/   open-to-internships/
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="https://github.com/Abdelrahman-ahmed-cs/Nazel"><img src="assets/card-nazel.webp" width="100%" alt="Nazel: download anything, convert everything"></a>
+<a href="https://github.com/Abdelrahman-ahmed-cs/Nazel"><img src="assets/card-nazel.webp" width="100%" alt="Nazel"></a>
 <h3>Nazel</h3>
 <p>A free desktop app that grabs video, music and photos from 1,000+ sites and converts them to whatever you need. Comes with a browser extension and Naz, a blue skull with a download arrow for a brain. No account, no tracking.</p>
 <p><code>Electron</code> <code>React</code> <code>TypeScript</code></p>
 <p><a href="https://github.com/Abdelrahman-ahmed-cs/Nazel/releases/latest">download</a> · <a href="https://github.com/Abdelrahman-ahmed-cs/Nazel">code</a></p>
 </td>
 <td width="50%" valign="top">
-<a href="https://github.com/Abdelrahman-ahmed-cs/on-fire"><img src="assets/card-onfire.webp" width="100%" alt="On Fire: live satellite fire map"></a>
+<a href="https://github.com/Abdelrahman-ahmed-cs/on-fire"><img src="assets/card-onfire.webp" width="100%" alt="On Fire"></a>
 <h3>On Fire</h3>
 <p>25 years of NASA fire detections from two satellite sensors, merged into one honest record. Cut the gap between them from 144% to 30% across 27 countries and added a fire-risk model. Built in 48 hours by a team of six at NASA Space Apps Cairo 2026.</p>
 <p><code>Python</code> <code>FastAPI</code> <code>React</code> <code>ML</code></p>
