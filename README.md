@@ -1,187 +1,116 @@
-<!--
-  ╔══════════════════════════════════════════════════════════════╗
-  ║   Abdelrahman Ahmed — GitHub Profile README                    ║
-  ║   Tip: most images below render only on GitHub.com, not in     ║
-  ║   local editors. Push the repo and view your profile to see    ║
-  ║   the animations live.                                         ║
-  ╚══════════════════════════════════════════════════════════════╝
--->
-
-<!-- ===================== ANIMATED HEADER ===================== -->
 <div align="center">
 
-<a href="https://github.com/Abdelrahman-ahmed-cs">
-  <img src="https://raw.githubusercontent.com/Abdelrahman-ahmed-cs/Abdelrahman-ahmed-cs/main/assets/header.svg" width="100%" alt="Abdelrahman Ahmed — Computer Science Student, Full-Stack & ML Builder"/>
-</a>
+<a href="https://github.com/Abdelrahman-ahmed-cs"><img src="assets/banner.webp" width="100%" alt="Abdelrahman Ahmed. I build it, then I break it."></a>
 
-<!-- Typing animation -->
-<a href="https://github.com/Abdelrahman-ahmed-cs">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=2800&pause=900&color=8E2DE2&center=true&vCenter=true&width=720&lines=I+build+things+that+actually+help+people.;Full-Stack+Engineering+%E2%9C%A6+Machine+Learning;From+Kubernetes+clusters+to+genetic+algorithms;CS+%40+Alexandria+University+%C2%B7+Class+of+2028" alt="Typing SVG" />
-</a>
-
-<br/>
-
-<!-- Quick social row -->
-<a href="https://linkedin.com/in/abdelrahman-ahmed-inf0">
-  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
-</a>
-<a href="mailto:ahmed.abdelrahman.cs@gmail.com">
-  <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
-</a>
-<a href="https://github.com/Abdelrahman-ahmed-cs">
-  <img src="https://img.shields.io/badge/Location-Alexandria,%20Egypt-2EA043?style=for-the-badge&logo=googlemaps&logoColor=white" alt="Location"/>
-</a>
-<img src="https://komarev.com/ghpvc/?username=Abdelrahman-ahmed-cs&style=for-the-badge&color=8E2DE2&label=PROFILE+VIEWS" alt="Profile views"/>
+<a href="https://manasa-eg.com"><img src="https://img.shields.io/badge/HESSATY-FF3B1F?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Hessaty"></a>
+<a href="https://linkedin.com/in/abdelrahman-ahmed-inf0"><img src="https://img.shields.io/badge/LINKEDIN-0B0B0D?style=for-the-badge" alt="LinkedIn"></a>
+<a href="mailto:ahmed.abdelrahman.cs@gmail.com"><img src="https://img.shields.io/badge/SAY_HI-FF3B1F?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
 
 </div>
 
-<!-- ===================== ABOUT ===================== -->
-## <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="28"> Hey, I'm Abdelrahman
+```text
+abdelrahman@cairo:~$ whoami
+> full-stack developer. third-year cs student at alexandria university, majoring in cybersecurity.
+> i ship products real people use, then attack them before anyone else does.
 
-```typescript
-const abdelrahman = {
-  role:      "CS Student & Full-Stack / ML Builder",
-  based_in:  "Alexandria, Egypt 🇪🇬",
-  studying:  "B.Sc. Computer Science @ Alexandria University (2028)",
-  focus:     ["Full-Stack Web", "Machine Learning", "DevOps", "Systems"],
-  currently: "Shipping projects that solve real problems",
-  fun_fact:  "I taught 20 high-schoolers to build their first webpage 🎓",
-  mindset:   "Translate hard ideas into things people can actually use",
-};
+abdelrahman@cairo:~$ uptime
+> hessaty            6 teachers, 400+ students     running since apr 2026
+> spark in physics   1,000+ students               running since jul 2026
+
+abdelrahman@cairo:~$ ls ./now
+running-hessaty/   maintaining-spark/   open-to-internships/
 ```
 
-I'm a third-year Computer Science student who learns by **building real systems** — not just
-tutorials. I've deployed a full educational platform on Kubernetes, written a Unix shell from
-scratch in C, and built ML pipelines from raw data to cross-validated models. I care about clean
-architecture, teaching what I learn, and writing code other people are happy to maintain.
+<img src="assets/shipped.webp" width="100%" alt="Things I shipped">
 
-> **Looking for:** Software Engineering / ML internships where I can ship, learn from great
-> engineers, and grow fast. 📬 [Let's talk.](mailto:ahmed.abdelrahman.cs@gmail.com)
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://manasa-eg.com"><img src="assets/card-hessaty.webp" width="100%" alt="Hessaty: everything around the class"></a>
+<h3>Hessaty</h3>
+<p>A school platform I founded, built solo and run. Every teacher gets a branded academy on their own subdomain: protected video, auto-graded exams, payments, WhatsApp reports to parents, and an offline QR scanner for attendance. A Gemini agent marks essays, even photographed handwriting.</p>
+<p><code>Vue</code> <code>Node.js</code> <code>Appwrite</code> <code>Kubernetes</code></p>
+<p><a href="https://manasa-eg.com">visit</a></p>
+</td>
+<td width="50%" valign="top">
+<a href="https://sparkinphysics.com"><img src="assets/card-spark.webp" width="100%" alt="Spark in Physics homepage"></a>
+<h3>Spark in Physics</h3>
+<p>A complete learning platform that takes one teacher's physics courses online. Built, sold, and live with 1,000+ students. I keep it running under a support contract, with Firestore security rules backed by 44 automated tests.</p>
+<p><code>React</code> <code>TypeScript</code> <code>Firebase</code> <code>Cloudflare Workers</code></p>
+<p><a href="https://sparkinphysics.com">visit</a></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/Abdelrahman-ahmed-cs/Nazel"><img src="assets/card-nazel.webp" width="100%" alt="Nazel: download anything, convert everything"></a>
+<h3>Nazel</h3>
+<p>A free desktop app that grabs video, music and photos from 1,000+ sites and converts them to whatever you need. Comes with a browser extension and Naz, a blue skull with a download arrow for a brain. No account, no tracking.</p>
+<p><code>Electron</code> <code>React</code> <code>TypeScript</code></p>
+<p><a href="https://github.com/Abdelrahman-ahmed-cs/Nazel/releases/latest">download</a> · <a href="https://github.com/Abdelrahman-ahmed-cs/Nazel">code</a></p>
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/Abdelrahman-ahmed-cs/on-fire"><img src="assets/card-onfire.webp" width="100%" alt="On Fire: live satellite fire map"></a>
+<h3>On Fire</h3>
+<p>25 years of NASA fire detections from two satellite sensors, merged into one honest record. Cut the gap between them from 144% to 30% across 27 countries and added a fire-risk model. Built in 48 hours by a team of six at NASA Space Apps Cairo 2026.</p>
+<p><code>Python</code> <code>FastAPI</code> <code>React</code> <code>ML</code></p>
+<p><a href="https://www.youtube.com/watch?v=iv5ABSGmRbU">watch</a> · <a href="https://github.com/Abdelrahman-ahmed-cs/on-fire">code</a></p>
+</td>
+</tr>
+</table>
 
-<!-- ===================== TECH STACK ===================== -->
-## 🛠️ My Toolbox
+<p align="center">+ <b>Hessaty Docs</b>, an engine that rebuilds messy Word files into clean question sheets. No AI, 128 automated tests, and every upload treated as hostile.</p>
+
+<img src="assets/broke.webp" width="100%" alt="Things I broke">
+
+| target | what happened |
+| :-- | :-- |
+| **my own platform** | White-box review of every function, bucket and payment flow in Hessaty. **33 vulnerabilities found, 7 critical.** Then came server-side payment checks, locked-down permissions, CSP, brute-force lockout and tamper alerts. |
+| **my own code** | Semgrep across 1,170 files plus OWASP ZAP in an isolated Docker lab. 134 matches triaged down to 4 real issues. All 4 fixed, 21 tests added, re-tested clean. |
+| **[CyberRange](https://github.com/Abdelrahman-ahmed-cs/cyberrange-app)** | Team security review of a Flask CTF app: threat model, 12 findings, fixes and regression tests. I led four: score integrity, file containment and session settings. |
+| **[Get-EndpointHealth](https://github.com/Abdelrahman-ahmed-cs/Get-EndpointHealth)** | Nothing, it's read-only. A PowerShell check of a Windows machine against basic security baselines. |
+
+<img src="assets/tools.webp" width="100%" alt="Tiny free tools">
+
+<p align="center">Everything runs in your browser. Nothing gets uploaded.</p>
+
+| tool | why it exists | |
+| :-- | :-- | :-- |
+| **[PDF Studio](https://github.com/Abdelrahman-ahmed-cs/pdf-studio)** | annotate, reorder, merge and sign PDFs without paying for it | [open](https://abdelrahman-ahmed-cs.github.io/pdf-studio/) |
+| **[Private PDF](https://github.com/Abdelrahman-ahmed-cs/private-pdf)** | merge, split and rotate without handing your contract to a random site | [open](https://abdelrahman-ahmed-cs.github.io/private-pdf/) |
+| **[MetaWipe](https://github.com/Abdelrahman-ahmed-cs/metawipe)** | your photos know where you live. this makes them forget | [open](https://abdelrahman-ahmed-cs.github.io/metawipe/) |
+| **[Scam Shield](https://github.com/Abdelrahman-ahmed-cs/scam-shield)** | paste a shady link or text, get the warning signs in plain language | [open](https://abdelrahman-ahmed-cs.github.io/scam-shield/) |
+| **[Clear Reader](https://github.com/Abdelrahman-ahmed-cs/clear-reader)** | dyslexia-friendly fonts, spacing and read-aloud for any text | [open](https://abdelrahman-ahmed-cs.github.io/clear-reader/) |
+
+<img src="assets/toolbox.webp" width="100%" alt="Toolbox">
 
 <div align="center">
 
-**Languages**
+<img src="https://skillicons.dev/icons?i=ts,js,python,c,java,bash,vue,react,nodejs,fastapi,electron,firebase&perline=12" alt="TypeScript, JavaScript, Python, C, Java, Bash, Vue, React, Node.js, FastAPI, Electron, Firebase">
 
-<img src="https://skillicons.dev/icons?i=ts,python,c,java,js,html,css&theme=dark" alt="languages"/>
+<img src="https://skillicons.dev/icons?i=appwrite,workers,postgres,mysql,docker,kubernetes,aws,linux,git,githubactions,sklearn,powershell&perline=12" alt="Appwrite, Cloudflare Workers, PostgreSQL, MySQL, Docker, Kubernetes, AWS, Linux, Git, GitHub Actions, scikit-learn, PowerShell">
 
-**Frontend & Backend**
-
-<img src="https://skillicons.dev/icons?i=vue,nodejs,express,tailwind&theme=dark" alt="frontend backend"/>
-
-**Data Science & Machine Learning**
-
-<img src="https://skillicons.dev/icons?i=python,sklearn,pytorch&theme=dark" alt="ml"/>
-&nbsp;
-<img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white"/>
-<img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white"/>
-<img src="https://img.shields.io/badge/Genetic%20Algorithms-6E48AA?style=for-the-badge&logo=git&logoColor=white"/>
-
-**DevOps & Databases**
-
-<img src="https://skillicons.dev/icons?i=kubernetes,docker,linux,git,github,mysql,postgres&theme=dark" alt="devops"/>
+`semgrep` `owasp zap` `burp suite` `nmap` `metasploit` `splunk` `fortisiem` `elk`
 
 </div>
 
-<!-- ===================== GITHUB STATS ===================== -->
-## 📊 GitHub in Motion
+<img src="assets/receipts.webp" width="100%" alt="Receipts">
 
-<div align="center">
-
-<img height="180em" src="https://github-readme-stats.vercel.app/api?username=Abdelrahman-ahmed-cs&show_icons=true&theme=radical&include_all_commits=true&count_private=true&hide_border=true&bg_color=0D1117&title_color=8E2DE2&icon_color=00C9FF" alt="stats"/>
-<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Abdelrahman-ahmed-cs&layout=compact&langs_count=8&theme=radical&hide_border=true&bg_color=0D1117&title_color=8E2DE2" alt="top langs"/>
-
-<br/>
-
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=Abdelrahman-ahmed-cs&theme=radical&hide_border=true&background=0D1117&stroke=8E2DE2&ring=00C9FF&fire=8E2DE2&currStreakLabel=00C9FF" alt="streak"/>
-
-</div>
-
-<!-- ===================== SNAKE ANIMATION ===================== -->
-## 🐍 Watch My Contributions Get Eaten
+| when | what |
+| :-- | :-- |
+| **Nov 2026** | Galactic Problem Solver, NASA Space Apps Challenge |
+| **Sep 2026** | SOC Analyst, NTI with EG-CERT. Named among the top performers |
+| **Sep 2026** | Cyber Security (SOC), 140 hours, TechTrek Academy. 100% on the capstone |
+| **Jul – Sep 2026** | Summer intern at CIB: digital banking, generative AI and data science, cybersecurity |
+| **May 2026** | AWS Academy Cloud Foundations |
+| **Aug 2025** | Taught HTML and CSS to 20 high-school students. Every one of them built a page |
 
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Abdelrahman-ahmed-cs/Abdelrahman-ahmed-cs/output/github-contribution-grid-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Abdelrahman-ahmed-cs/Abdelrahman-ahmed-cs/output/github-contribution-grid-snake.svg" />
-  <img alt="github contribution snake animation" src="https://raw.githubusercontent.com/Abdelrahman-ahmed-cs/Abdelrahman-ahmed-cs/output/github-contribution-grid-snake.svg" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Abdelrahman-ahmed-cs/Abdelrahman-ahmed-cs/output/github-contribution-grid-snake-dark.svg">
+  <img src="https://raw.githubusercontent.com/Abdelrahman-ahmed-cs/Abdelrahman-ahmed-cs/output/github-contribution-grid-snake.svg" width="100%" alt="A snake eating my contribution graph">
 </picture>
 
-</div>
-
-<!-- ===================== OPEN SOURCE TOOLS ===================== -->
-## 🌍 Open-Source Tools I've Shipped
-
-> Free, privacy-first web apps that solve real everyday problems. Each runs 100%
-> in your browser — no servers, no tracking, no cost — and is live right now.
-
-<div align="center">
-
-| Tool | The problem it solves | Try it live |
-|------|-----------------------|-------------|
-| **🔒 [Private PDF](https://github.com/Abdelrahman-ahmed-cs/private-pdf)** | People upload sensitive contracts & IDs to sketchy "free PDF" sites. This merges/splits/rotates PDFs entirely in your browser — nothing is uploaded. | **[Open ↗](https://abdelrahman-ahmed-cs.github.io/private-pdf/)** |
-| **🛡️ [Scam Shield](https://github.com/Abdelrahman-ahmed-cs/scam-shield)** | Phishing links & scam texts drain money from people daily. Paste one and get a plain-language report of the warning signs. | **[Open ↗](https://abdelrahman-ahmed-cs.github.io/scam-shield/)** |
-| **📍 [MetaWipe](https://github.com/Abdelrahman-ahmed-cs/metawipe)** | Photos secretly store your GPS home location. This shows it, then strips it out — losslessly. | **[Open ↗](https://abdelrahman-ahmed-cs.github.io/metawipe/)** |
-| **📖 [Clear Reader](https://github.com/Abdelrahman-ahmed-cs/clear-reader)** | The web is hard to read with dyslexia / low vision. Reformat any text with friendly fonts, spacing & read-aloud. | **[Open ↗](https://abdelrahman-ahmed-cs.github.io/clear-reader/)** |
-| **🖊️ [PDF Studio](https://github.com/Abdelrahman-ahmed-cs/pdf-studio)** | Editing PDFs costs money or risks privacy. A free Acrobat-style editor: annotate, organize pages, merge & sign — all in your browser. | **[Open ↗](https://abdelrahman-ahmed-cs.github.io/pdf-studio/)** |
-
-</div>
-
-<!-- ===================== FEATURED PROJECTS ===================== -->
-## 🚀 Things I've Built
-
-<div align="center">
-
-| Project | What it does | Stack |
-|---------|--------------|-------|
-| **🎓 Full-Stack Educational Platform** | Multi-role platform (student/instructor/admin) with payments, exams, auto-grading & analytics — deployed on Kubernetes with full CI/CD | `TypeScript` `Vue` `SQL` `Kubernetes` |
-| **🤖 Scientific Data & ML System** | End-to-end ML pipeline: preprocessing → feature engineering → models → evaluation, plus clustering, fuzzy logic & genetic algorithms | `Python` `Pandas` `Scikit-learn` |
-| **🐚 Unix-like Command Shell** | Custom shell in C with process management, piping, I/O redirection, signals & built-in commands | `C` `Linux Syscalls` |
-| **✈️ Flight Management System** | Modular OOP system with role-based workflows and relational persistence | `Java` `MySQL` `OOP` |
-
-</div>
-
-<div align="center">
-  <i>📌 Pin these repos on your profile so they show up right here as live cards.</i>
-</div>
-
-<!-- ===================== TROPHIES ===================== -->
-## 🏆 Trophy Shelf
-
-<div align="center">
-
-<img src="https://github-profile-trophy.vercel.app/?username=Abdelrahman-ahmed-cs&theme=radical&no-frame=true&no-bg=true&column=7&margin-w=10&margin-h=10" alt="trophies"/>
-
-</div>
-
-<!-- ===================== ACTIVITY GRAPH ===================== -->
-## 📈 Contribution Graph
-
-<div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Abdelrahman-ahmed-cs&theme=react-dark&bg_color=0D1117&color=8E2DE2&line=00C9FF&point=ffffff&hide_border=true&area=true" alt="activity graph" width="100%"/>
-
-</div>
-
-<!-- ===================== BEYOND CODE ===================== -->
-## 🌱 Beyond the Code
-
-- 🎓 **Technical Educator** — taught web dev fundamentals to 20 high-school students at an AAST summer internship.
-- 🤝 **Fundraising Director** @ Rotary Interact Lighthouse — led campaigns & teams for 2 years.
-- 💡 **IEEE Computer Society** member — workshops, knowledge-sharing, staying sharp.
-
-<!-- ===================== QUOTE ===================== -->
-<div align="center">
-
-<img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical" alt="quote"/>
-
-<br/><br/>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00C9FF,50:4A00E0,100:8E2DE2&height=120&section=footer" width="100%" alt="footer"/>
-
-<b>Thanks for stopping by — let's build something that matters. ✦</b>
+got something worth building, or breaking? **[say hi](mailto:ahmed.abdelrahman.cs@gmail.com)**
 
 </div>
