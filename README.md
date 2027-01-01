@@ -19,6 +19,9 @@ abdelrahman@cairo:~$ uptime
 
 abdelrahman@cairo:~$ ls ./now
 running-hessaty/   maintaining-spark/   open-to-internships/
+
+abdelrahman@cairo:~$ cat ./contact
+> ahmed.abdelrahman.cs@gmail.com
 ```
 
 <img src="assets/shipped.webp" width="100%" alt="Things I shipped">
@@ -111,6 +114,6 @@ running-hessaty/   maintaining-spark/   open-to-internships/
   <img src="https://raw.githubusercontent.com/Abdelrahman-ahmed-cs/Abdelrahman-ahmed-cs/output/github-contribution-grid-snake.svg" width="100%" alt="A snake eating my contribution graph">
 </picture>
 
-got something worth building, or breaking? **[say hi](mailto:ahmed.abdelrahman.cs@gmail.com)**
+got something worth building, or breaking? **[ahmed.abdelrahman.cs@gmail.com](mailto:ahmed.abdelrahman.cs@gmail.com)**
 
 </div>
